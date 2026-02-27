@@ -1,2 +1,5 @@
-# awesome-python-resources
-Takip ettiğim Python kütüphaneleri, makaleler ve faydalı dökümanlar.
+# Faydalı Python Kaynakları
+Kendimi geliştirirken kullandığım kaynaklar:
+- [Python Resmi Dökümantasyon](https://docs.python.org/)
+- [Real Python](https://realpython.com/)
+- Takip ettiğim kütüphaneler: Pandas, Requests, BeautifulSoup.
